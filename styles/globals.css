@@ -1,0 +1,9 @@
+/* styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Você pode adicionar seus estilos globais personalizados aqui */
+body {
+  font-family: 'Inter', sans-serif; /* Exemplo de fonte */
+}
